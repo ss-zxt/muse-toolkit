@@ -1,0 +1,5 @@
+name: browser_internal_admin_handoff
+title: Browser Internal Page Handoff
+description: Work with the user through a browser on a router, local console or other internal page when Muse cannot open, verify control of, or log in to that page alone.
+category: Work and knowledge
+include_in_prompt: false

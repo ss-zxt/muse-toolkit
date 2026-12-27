@@ -1,0 +1,5 @@
+name: urnetwork_redraw_strategy
+title: URnetwork redraw strategy
+description: Run a URnetwork residential redraw or similar scarce pool search by measuring candidate yield each round and widening search filters early while keeping quality gates fixed.
+category: Work and knowledge
+include_in_prompt: false

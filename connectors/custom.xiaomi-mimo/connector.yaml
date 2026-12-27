@@ -1,0 +1,5 @@
+id: "custom.xiaomi-mimo"
+title: "Xiaomi Mimo"
+description: "Use Xiaomi Mimo through its registered API."
+include_in_prompt: true
+require_auth: true

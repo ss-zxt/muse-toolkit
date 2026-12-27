@@ -1,0 +1,5 @@
+name: shared_session_keepalive
+title: Shared Session Keepalive
+description: Set up or fix a scheduled keepalive, patrol or wake up job for a cloud computer or shared account so it probes first and signs in only on failure, without kicking the user session.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: storyboard_short_video
+title: Storyboard short video production
+description: Produce a timed, multi-shot vertical short video from a user storyboard by generating it in segments, verifying each cut and accessory, and splicing only after preview.
+category: Media
+include_in_prompt: false

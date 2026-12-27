@@ -1,0 +1,5 @@
+name: screenshot_guided_network_diagnosis
+title: Screenshot guided network diagnosis
+description: Diagnose proxy, router and speed test problems from user screenshots by reading the exact screen, verifying measurement conditions and using one decisive check before recommending any change.
+category: Work and knowledge
+include_in_prompt: false

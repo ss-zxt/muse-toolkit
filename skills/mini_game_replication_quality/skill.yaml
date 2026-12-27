@@ -1,0 +1,5 @@
+name: mini_game_replication_quality
+title: Mini Game Replication and Quality Gate
+description: Replicate a hot mini game from a reference video for a phone platform (抖音小站, 小游戏复刻, 热门游戏, 试玩, 游戏质量, 精致重做, 发表页把关) by watching the complete play process, matching its flow and polish, playtesting a full run, and auditing every version before it is queued or published.
+category: Creation
+include_in_prompt: false

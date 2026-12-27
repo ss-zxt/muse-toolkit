@@ -1,0 +1,5 @@
+name: ephemeral_instance_work
+title: Timed and Remote Session Work
+description: Run work inside a timed notebook, cloud instance or other expiring session, and long background tests on a remote cloud computer or VPS over SSH （云电脑后台实测， SSH断开进程被杀， 计划任务， 长任务心跳， 远程后台进程存活验证）, by pinning the deadline and quota first, proving the file channel and that a detached job survives disconnect, and retrieving verified results before the session ends.
+category: Work and knowledge
+include_in_prompt: false

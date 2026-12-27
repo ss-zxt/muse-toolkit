@@ -1,0 +1,5 @@
+name: desktop_chat_messaging
+title: Desktop Chat Messaging
+description: Send messages and watch for replies in a desktop chat app such as WeChat on a local or remote cloud desktop when no connector exists, by verifying the window, pasting whole messages and checking on a stated schedule.
+category: Communication
+include_in_prompt: false

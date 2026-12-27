@@ -1,0 +1,5 @@
+name: live_status_dashboard
+title: Space Build and Live Status Boards
+description: Build or fix a space, dashboard or board (空间台, 影视台, 仿版台子, 磁力播放台, 部门办公室台子), including self reviewing a visual or 3D scene against its reference image for perspective, proportions and mood before delivery (3D场景, 透视, 参考图自审, 科技感, 不要半成品), syncing a status change to every layer that shows it (同步到台子, 账本卡, 候选池, 周测记录, 顺序表正本, 实测同步), judging whether a cloned project content layer and plugin runtime can run in a space, live status, benchmark product features, media search, covers, embedded playback (内嵌播放) and migrated content, verifying real content and a playing frame on the user phone instead of slots, stored data, placeholders or builder claims.
+category: Work and knowledge
+include_in_prompt: false

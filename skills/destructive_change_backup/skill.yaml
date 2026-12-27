@@ -1,0 +1,5 @@
+name: destructive_change_backup
+title: Destructive Change Backup, Backup Pack Sharing and Credential Rotation
+description: Protect apps, settings, drivers and files before a destructive change, audit and redact a backup or restore pack （备份包/恢复包脱敏， subscription and node links treated as credentials) before it is shared, and rotate leaked credentials （凭据轮换） through every downstream client with old values proven dead.
+category: Work and knowledge
+include_in_prompt: false

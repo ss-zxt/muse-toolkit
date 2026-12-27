@@ -1,0 +1,5 @@
+name: "urnetwork-residential"
+title: "URnetwork Free Residential IP Guide"
+description: "Use URnetwork's free tier (P2P residential proxies) to draw, test, filter and pin a clean residential exit (e.g. AT&T, T-Mobile, Comcast) via its official API — register, get a long-term API key, draw proxies, test exits, check ISP and fraud score, pin to a specific provider, and build FlClash / v2rayN / Shadowrocket configs."
+category: "Work and knowledge"
+include_in_prompt: true

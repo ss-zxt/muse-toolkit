@@ -1,0 +1,68 @@
+# 凭据与密钥（绝不进仓）
+.env
+*.env
+.env.*
+!*.env.example
+*secret*
+credentials*
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*.token
+auth.json
+cookies*.txt
+
+# 备份与恢复包（默认带凭据/基础设施地图，只给自己账号）
+.muse-toolkit-backup/
+backup*/
+*.bak
+*.orig
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+
+# 二进制与安装包
+*.exe
+*.msi
+*.dmg
+*.deb
+*.rpm
+*.apk
+*.bin
+*.so
+*.dll
+*.dylib
+
+# 私人记忆与本地状态（模板在 templates/，家目录正本不进仓）
+/MEMORY.md
+/USER.md
+/memory/
+side-chats/
+peer-connections/
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# 依赖与构建产物
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+build/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
