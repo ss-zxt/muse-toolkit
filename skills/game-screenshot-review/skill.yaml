@@ -1,0 +1,5 @@
+name: game-screenshot-review
+title: Game Screenshot Review
+description: Screenshot-review mini games before delivery (游戏截图, 截图自审, 首屏验收, 美观档, 交游戏先截图) by rendering 390x844 start/play/result shots via headless browser or node-canvas fallback, playtesting the full touch flow, verifying the dy.ready guard, and honestly marking untested items.
+category: Creation
+include_in_prompt: false

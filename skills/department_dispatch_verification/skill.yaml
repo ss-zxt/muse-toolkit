@@ -1,0 +1,5 @@
+name: department_dispatch_verification
+title: Department Dispatch and Obedience Verification
+description: Dispatch work to connected department accounts and verify they obey (部门派单, 调教部门, 不弹卡, 听指挥, 汇报格式, 汇报到旁聊, 异常在旁聊报, 运维卡住) by saving and reading back the standing rule, sending an executable packet, passing a small real test in the right chat with formatted evidence, and unblocking stuck work without taking it over.
+category: Work and knowledge
+include_in_prompt: false

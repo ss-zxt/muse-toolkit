@@ -1,6 +1,6 @@
 # Skills（脱敏公开版）
 
-本目录收录 19 个技能的脱敏版：只含 SKILL.md、必要的脚本与参考文档，
+本目录收录 22 个技能的脱敏版：只含 SKILL.md、必要的脚本与参考文档，
 不含任何凭据、账号、节点、订阅链接、个人额度账本或运行数据。
 使用前请按各技能说明自备账号与 Key，并存放在保险库/环境变量中，不要写进文件。
 
@@ -19,7 +19,9 @@
 | urnetwork-residential | 教程主体源自公开文章（见技能内出处） | URnetwork 住宅出口抽取流程；文内地区 ID 为公开 API 常量 |
 
 其余技能（free-model-rotation-cn 中文适配版、quark-share-download、
-urnetwork_redraw_strategy 及 9 个方法类小技能）为本仓作者自建/适配，
+douyin-video-text 抖音单条文本抓取、game-screenshot-review 小游戏截图验收、
+department_dispatch_verification 部门派单调教验证、urnetwork_redraw_strategy
+及 9 个方法类小技能）为本仓作者自建/适配，
 方法源自上表项目处已在各自 SKILL.md 内注明。
 
 ## 脱敏口径
